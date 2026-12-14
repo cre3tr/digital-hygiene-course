@@ -13,3 +13,6 @@ _site/
 .DS_Store
 .vscode/
 .idea/
+
+# local audit reports live in haven-ea
+AUDIT-*.md
